@@ -1,5 +1,7 @@
+import { asset } from '../lib/asset';
+
 export const audioConfig = {
-  backgroundTrack: '/audio/outer-wilds-theme.flac',
+  backgroundTrack: asset('/audio/outer-wilds-theme.flac'),
   defaultVolume: 0.25,
   storageKeys: {
     volume: 'outerWildsSprint.volume',

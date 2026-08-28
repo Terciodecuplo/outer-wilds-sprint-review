@@ -1,3 +1,5 @@
+import { asset } from '../lib/asset';
+
 export type SolarSystemLocation = {
   id: string;
   title: string;
@@ -21,7 +23,7 @@ export const solarSystem: SolarSystemLocation[] = [
     description: 'A quiet wooded planet, home to a small village of curious explorers.',
     curiosity:
       "Each planet in this system is its own puzzle. No two share the same gravity, behavior, or appearance. All of them are open to explore from the very beginning. The only thing holding you back is not yet understanding what surrounds you.",
-    image: '/images/outer-wilds/timber-hearth.png',
+    image: asset('/images/outer-wilds/timber-hearth.png'),
   },
   {
     id: 'attlerock',
@@ -29,7 +31,7 @@ export const solarSystem: SolarSystemLocation[] = [
     description: "Timber Hearth's dry, cratered moon.",
     curiosity:
       "There's no progression system or levels pushing you to improve. Instead, your curiosity, your hunger to understand what surrounds you, and a small ship log are the only things that push you to launch again and again, and keep exploring.",
-    image: '/images/outer-wilds/attlerock.png',
+    image: asset('/images/outer-wilds/attlerock.png'),
   },
   {
     id: 'giants-deep',
@@ -37,7 +39,7 @@ export const solarSystem: SolarSystemLocation[] = [
     description: 'An ocean planet wrapped in violent storms.',
     curiosity:
       'Outer Wilds explores not just the solar system, but friendship and companionship, and how those bonds hold steady and push you forward no matter the distance between you. Those relationships, together with everything you discover as a player, carry through, loop after loop.',
-    image: '/images/outer-wilds/giants-deep.png',
+    image: asset('/images/outer-wilds/giants-deep.png'),
   },
   {
     id: 'brittle-hollow',
@@ -45,7 +47,7 @@ export const solarSystem: SolarSystemLocation[] = [
     description: 'A hollow world whose surface keeps crumbling into the black hole at its core.',
     curiosity:
       "The soundtrack is largely diegetic. Across the whole game, one song is slowly built from the instruments each of your companions carries. It's the leitmotif that holds the group together no matter the distance, the same way we come together here every two weeks.",
-    image: '/images/outer-wilds/brittle-hollow.png',
+    image: asset('/images/outer-wilds/brittle-hollow.png'),
   },
   {
     id: 'ember-twin',
@@ -54,7 +56,7 @@ export const solarSystem: SolarSystemLocation[] = [
       'One half of a pair of twin planets, slowly trading sand with its sibling Ash Twin, which hides an ancient, humming machine beneath the surface.',
     curiosity:
       "The loop runs for a fixed length of time, and everything inside it happens in real time. How that passing time affects the entire solar system is the game's core mechanic, built on real, consistent physics across every planet and every moving piece.",
-    image: '/images/outer-wilds/ember-twin.png',
+    image: asset('/images/outer-wilds/ember-twin.png'),
   },
   {
     id: 'dark-bramble',
@@ -62,7 +64,7 @@ export const solarSystem: SolarSystemLocation[] = [
     description: 'A tangle of thorned vines and pockets of impossible space.',
     curiosity:
       'The core content of the game can be completed in under half an hour, yet finishing it usually takes players between 20 and 30 hours. There\'s also an expansion, "Echoes of the Eye", which expands the story and adds another 10 to 15 hours of play.',
-    image: '/images/outer-wilds/dark-bramble.png',
+    image: asset('/images/outer-wilds/dark-bramble.png'),
   },
 ];
 

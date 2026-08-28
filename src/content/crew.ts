@@ -1,3 +1,5 @@
+import { asset } from '../lib/asset';
+
 export type CrewMember = {
   id: string;
   name: string;
@@ -20,7 +22,7 @@ export const crew: CrewMember[] = [
   {
     id: 'chert',
     name: 'Chert',
-    image: '/images/crew/chert.png',
+    image: asset('/images/crew/chert.png'),
     depth: 0.6,
     rotation: -3,
     scale: 0.95,
@@ -31,7 +33,7 @@ export const crew: CrewMember[] = [
   {
     id: 'riebeck',
     name: 'Riebeck',
-    image: '/images/crew/riebeck.png',
+    image: asset('/images/crew/riebeck.png'),
     depth: 0.85,
     rotation: 4,
     scale: 1.05,
@@ -42,7 +44,7 @@ export const crew: CrewMember[] = [
   {
     id: 'gabbro',
     name: 'Gabbro',
-    image: '/images/crew/gabbro.png',
+    image: asset('/images/crew/gabbro.png'),
     depth: 0.4,
     rotation: -6,
     scale: 0.8,
@@ -53,7 +55,7 @@ export const crew: CrewMember[] = [
   {
     id: 'feldspar',
     name: 'Feldspar',
-    image: '/images/crew/feldspar.png',
+    image: asset('/images/crew/feldspar.png'),
     depth: 0.95,
     rotation: 5,
     scale: 1.1,
@@ -64,7 +66,7 @@ export const crew: CrewMember[] = [
   {
     id: 'esker',
     name: 'Esker',
-    image: '/images/crew/esker.png',
+    image: asset('/images/crew/esker.png'),
     depth: 0.55,
     rotation: -2,
     scale: 0.9,
@@ -75,7 +77,7 @@ export const crew: CrewMember[] = [
   {
     id: 'gneiss',
     name: 'Gneiss',
-    image: '/images/crew/gneiss.png',
+    image: asset('/images/crew/gneiss.png'),
     depth: 0.7,
     rotation: 3,
     scale: 1,
