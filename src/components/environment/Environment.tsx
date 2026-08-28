@@ -1,6 +1,5 @@
 import { useEnvironment } from '../../context/EnvironmentContext';
 import { Starfield } from './Starfield';
-import { CampfireLayer } from './CampfireLayer';
 import styles from './Environment.module.css';
 
 /**
@@ -8,8 +7,7 @@ import styles from './Environment.module.css';
  * gradual transformation between them, all driven by journeyProgress.
  */
 export function Environment() {
-  const { journeyProgress, warmth, starVisibility, campfireVisibility } = useEnvironment();
-  const variant = journeyProgress < 0.5 ? 'intro' : 'return';
+  const { warmth, starVisibility } = useEnvironment();
 
   return (
     <div className={styles.root} aria-hidden="true">
@@ -17,9 +15,6 @@ export function Environment() {
       <div className={styles.warmGlow} style={{ opacity: warmth }} />
       <div className={styles.starLayer} style={{ opacity: starVisibility }}>
         <Starfield visibility={starVisibility} />
-      </div>
-      <div className={styles.campfireLayer} style={{ opacity: campfireVisibility }}>
-        <CampfireLayer variant={variant} />
       </div>
       <div className={styles.vignette} />
     </div>
