@@ -1,0 +1,13 @@
+.section {
+  min-height: 220vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theEnd {
+  font-size: var(--fs-statement);
+  font-family: var(--font-display);
+  color: var(--signal-cyan);
+  text-align: center;
+}

@@ -1,0 +1,34 @@
+.root {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-environment);
+  background: var(--space-black);
+  overflow: hidden;
+}
+
+.base {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 120% 80% at 50% 20%, var(--space-soft-blue) 0%, var(--space-deep-blue) 45%, var(--space-black) 100%);
+}
+
+.warmGlow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 55% at 50% 100%, rgba(255, 138, 61, 0.4) 0%, rgba(42, 23, 16, 0.5) 45%, transparent 75%);
+  transition: opacity 0.05s linear;
+}
+
+.starLayer,
+.campfireLayer {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.05s linear;
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 18vw 4vw rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+}

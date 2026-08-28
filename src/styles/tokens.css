@@ -1,0 +1,73 @@
+/*
+  Outer Wilds Sprint Review, design tokens.
+  Every color/spacing/type value used by the app should be defined here.
+  Do not hardcode colors inside components.
+*/
+
+:root {
+  /* space */
+  --space-black: #05060a;
+  --space-deep-blue: #0a1122;
+  --space-soft-blue: #16233d;
+  --space-line: rgba(190, 205, 230, 0.14);
+
+  /* text */
+  --text-primary: #f3efe6;
+  --text-secondary: #c7c3ba;
+  --text-muted: #8b8a8f;
+
+  /* campfire / warmth */
+  --campfire-orange: #ff8a3d;
+  --campfire-amber: #ffb347;
+  --campfire-red: #d9482b;
+  --warmth-black: #180d08;
+  --warmth-brown: #2a1710;
+
+  /* signals */
+  --signal-cyan: #6fe3d9;
+  --signal-soft-cyan: #a9f1ea;
+
+  /* nomai / stone (used sparingly for ancient-technological accents) */
+  --nomai-stone: #7c7568;
+  --nomai-light: #e8dcc3;
+
+  /* status */
+  --danger-red: #e2564f;
+  --success-teal: #6fe3b0;
+
+  /* type */
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', Georgia, 'Times New Roman', serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace;
+
+  --fs-hero: clamp(2.6rem, 6vw, 5.2rem);
+  --fs-statement: clamp(1.6rem, 3.4vw, 2.8rem);
+  --fs-heading: clamp(1.3rem, 2.2vw, 1.9rem);
+  --fs-body: clamp(1rem, 1.1vw, 1.15rem);
+  --fs-small: 0.85rem;
+  --fs-label: 0.72rem;
+
+  /* spacing */
+  --space-1: 0.4rem;
+  --space-2: 0.8rem;
+  --space-3: 1.6rem;
+  --space-4: 2.6rem;
+  --space-5: 4.5rem;
+  --space-6: 7rem;
+
+  /* motion */
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 0.25s;
+  --dur-med: 0.6s;
+  --dur-slow: 1.4s;
+
+  /* layers */
+  --z-environment: 0;
+  --z-crew: 5;
+  --z-content: 10;
+  --z-chrome: 40;
+  --z-overlay: 60;
+  --z-audio: 70;
+
+  color-scheme: dark;
+}

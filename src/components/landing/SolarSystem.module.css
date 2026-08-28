@@ -1,0 +1,88 @@
+.beat {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-4);
+  max-width: 76rem;
+  margin: 0 auto;
+}
+
+.reversed {
+  flex-direction: row-reverse;
+}
+
+.visual {
+  flex: 0 0 clamp(11rem, 22vw, 18rem);
+  aspect-ratio: 1;
+}
+
+.text {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Reversed rows (image on the right): the text sits at the row's start,
+   close to the left edge of the page. Push it further right for more
+   breathing room from that edge. */
+.beat.reversed .text {
+  margin-left: clamp(1rem, 5vw, 5rem);
+}
+
+.name {
+  font-size: var(--fs-heading);
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.description {
+  font-size: var(--fs-body);
+  color: var(--text-secondary);
+  max-width: 32rem;
+}
+
+.signal {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin: var(--space-3) 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: 0.16em;
+  color: var(--signal-cyan);
+}
+
+.signal::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--signal-cyan);
+  box-shadow: 0 0 8px var(--signal-cyan);
+}
+
+.curiosity {
+  font-size: var(--fs-body);
+  color: var(--text-muted);
+  font-style: italic;
+  max-width: 30rem;
+}
+
+@media (max-width: 860px) {
+  .beat,
+  .reversed {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-3);
+  }
+
+  .description,
+  .curiosity {
+    max-width: none;
+  }
+
+  .beat.reversed .text {
+    margin-left: 0;
+  }
+}

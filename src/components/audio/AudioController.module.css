@@ -1,0 +1,96 @@
+.controller {
+  position: fixed;
+  top: var(--space-3);
+  right: var(--space-3);
+  z-index: var(--z-audio);
+  display: flex;
+  align-items: center;
+  padding: var(--space-1);
+  background: rgba(10, 14, 24, 0.55);
+  border: 1px solid var(--space-line);
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+
+.expandable {
+  max-width: 0;
+  margin-left: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    max-width var(--dur-med) var(--ease-soft),
+    margin-left var(--dur-med) var(--ease-soft),
+    opacity var(--dur-fast) var(--ease-soft);
+}
+
+.controller:hover .expandable,
+.controller:focus-within .expandable {
+  max-width: 6rem;
+  margin-left: var(--space-2);
+  opacity: 1;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  color: var(--text-secondary);
+  transition: color var(--dur-fast) var(--ease-soft);
+}
+
+.button:hover,
+.button:focus-visible {
+  color: var(--signal-cyan);
+}
+
+.button svg {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 5.5rem;
+  height: 2px;
+  background: var(--space-line);
+  border-radius: 2px;
+  outline-offset: 4px;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--signal-cyan);
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  width: 0.7rem;
+  height: 0.7rem;
+  border: none;
+  border-radius: 50%;
+  background: var(--signal-cyan);
+  cursor: pointer;
+}
+
+.unavailable {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 720px) {
+  .slider {
+    width: 3.5rem;
+  }
+}
